@@ -1,7 +1,7 @@
 {
-  "version": "1.7.2.0",
-  "size": 212992,
-  "sha256": "dd10640b5beefbe9bf739906093ff1f4879540d1f670bf9e28848fa1885e8a19",
-  "url": "https://github.com/vadimstyr/Server-Anmeldung-Updates/releases/download/v1.7.2.0/ServerLogin.exe",
-  "changes": ["Neue Versionen erscheinen als Hinweis unten rechts", "Verbindungen mit offenen Dateien werden nicht mehr getrennt"]
+  "version": "1.8.0.0",
+  "size": 249856,
+  "sha256": "2cf030a4f41600cb1f7187605c84b476ecd865fc97f6fc300104e3a9fe9d34e9",
+  "url": "https://github.com/vadimstyr/Server-Anmeldung-Updates/releases/download/v1.8.0.0/ServerLogin.exe",
+  "changes": ["Kurze Einführung beim ersten Start, jederzeit wieder mit F1", "Verständlichere Meldung, wenn der Update-Dienst nicht erreichbar ist"]
 }
