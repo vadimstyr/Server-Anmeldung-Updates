@@ -1,7 +1,7 @@
 {
-  "version": "1.8.0.0",
-  "size": 249856,
-  "sha256": "2cf030a4f41600cb1f7187605c84b476ecd865fc97f6fc300104e3a9fe9d34e9",
-  "url": "https://github.com/vadimstyr/Server-Anmeldung-Updates/releases/download/v1.8.0.0/ServerLogin.exe",
-  "changes": ["Kurze Einführung beim ersten Start, jederzeit wieder mit F1", "Verständlichere Meldung, wenn der Update-Dienst nicht erreichbar ist"]
+  "version": "1.9.0.0",
+  "size": 268288,
+  "sha256": "36354ccb7368e8a1147cc1459d73cc9f13dfa15341d784123b7fccae45e26124",
+  "url": "https://github.com/vadimstyr/Server-Anmeldung-Updates/releases/download/v1.9.0.0/ServerLogin.exe",
+  "changes": ["„Trennen“ fragt nach, wenn auf einem Laufwerk noch Dateien geöffnet sind", "Ist ein Laufwerksbuchstabe schon anders belegt, fragt das Programm vor dem Ersetzen", "Das gespeicherte Passwort ist im Fenster nicht mehr lesbar"]
 }
